@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-black text-white antialiased;
+  }
+
+  ::selection {
+    @apply bg-lime text-black;
+  }
+}
+
+@layer utilities {
+  .section-label {
+    @apply text-xs font-sans uppercase tracking-widest2 text-lime;
+  }
+
+  .heading-serif {
+    @apply font-serif text-white;
+  }
+
+  .tag-pill {
+    @apply inline-block border border-zinc-800 px-3 py-1 font-sans text-[11px] uppercase tracking-wider text-muted-light;
+  }
+}
